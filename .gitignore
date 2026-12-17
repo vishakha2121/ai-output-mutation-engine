@@ -64724,33 +64724,3 @@ backend/.env
 frontend/.env
 *.env.local
 
-# ==========================================
-# REACT / NODE / FRONTEND
-# ==========================================
-node_modules/
-frontend/node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-.pnpm-store/
-
-# Production build
-frontend/dist/
-frontend/build/
-dist/
-build/
-
-# Vite cache
-.vite/
-frontend/.vite/
-
-# ==========================================
-# IDE / EDITOR FILES
-# ==========================================
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
